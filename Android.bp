@@ -94,7 +94,7 @@ cc_library_static {
     },
 
     cflags: [
-        "-O2",
+        "-O3",
         "-DANDROID",
         "-DWEBP_SWAP_16BIT_CSP",
         "-DWEBP_USE_THREAD",
@@ -193,7 +193,7 @@ cc_library_static {
     },
 
     cflags: [
-        "-O2",
+        "-O3",
         "-DANDROID",
         "-DWEBP_SWAP_16BIT_CSP",
         "-DWEBP_USE_THREAD",
